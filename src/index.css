@@ -1,10 +1,40 @@
+:root {
+  --bg: #ffffff;
+  --fg: #1a1a1a;
+  --btn-bg: #f0f0f0;
+  --btn-border: #c8c8c8;
+  color-scheme: light;
+}
+
+:root[data-theme='dark'] {
+  --bg: #1a1a1a;
+  --fg: #f0f0f0;
+  --btn-bg: #2d2d2d;
+  --btn-border: #555555;
+  color-scheme: dark;
+}
+
 body {
   font-family: system-ui, sans-serif;
   margin: 0;
+  background: var(--bg);
+  color: var(--fg);
 }
 
 main {
   display: grid;
   min-height: 100vh;
   place-items: center;
+}
+
+.theme-toggle {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--btn-border);
+  border-radius: 6px;
+  background: var(--btn-bg);
+  color: var(--fg);
+  cursor: pointer;
 }
